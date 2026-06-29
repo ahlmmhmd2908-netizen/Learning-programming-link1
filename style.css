@@ -1,0 +1,27 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;">@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap');
+body{
+  background-color: #4b3f72;
+  color: white;
+  font-family: Cinzel;
+}
+table{
+  background-color: lavender;
+  color: grey;
+  padding: 20px;
+  border-radius: 20px;
+  outline: none;
+  margin: 20px;
+  width: 80%;
+
+}
+footer{
+  margin: 10px;
+  background-color: #4285F4;
+  border-radius: 10px;  
+  text-align: center;
+}</pre>
+        </body>
+    </html>
